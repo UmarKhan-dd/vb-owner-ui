@@ -1,0 +1,87 @@
+{
+  "title": "إدارة AZS",
+  "dashboard": "لوحة التحكم",
+  "venues": "المرافق",
+  "bookings": "الحجوزات",
+  "financials": "المالية",
+  "settings": "الإعدادات",
+  "about": "عن التطبيق",
+  "login": "تسجيل الدخول",
+  "events": "الفعاليات",
+  "loading": "جارٍ التحميل...",
+  "error": "خطأ",
+  "common": {
+    "language": "اللغة",
+    "arabic": "العربية",
+    "english": "الإنجليزية",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "guestLogin": "المتابعة كزائر",
+    "signInWith": "تسجيل الدخول باستخدام",
+    "or": "أو",
+    "followUs": "تابعنا"
+  },
+  "pages": {
+    "login": {
+      "title": "مرحبًا بك في إدارة AZS",
+      "subtitle": "سجّل الدخول لإدارة مرافقك وحجوزاتك",
+      "emailPlaceholder": "أدخل بريدك الإلكتروني",
+      "passwordPlaceholder": "أدخل كلمة المرور",
+      "forgotPassword": "هل نسيت كلمة المرور؟",
+      "signIn": "تسجيل الدخول"
+    },
+    "about": {
+      "title": "عن AZS",
+      "appName": "AZS",
+      "version": "الإصدار",
+      "designedBy": "تم التصميم بواسطة",
+      "downloadExpoGo": "تحميل Expo Go",
+      "scanToInstall": "امسح للتثبيت",
+      "managerApp": "تطبيق المدير",
+      "playerApp": "تطبيق المستخدم"
+    },
+    "dashboard": {
+      "ownerDashboard": "لوحة تحكم المالك",
+      "totalRevenue": "إجمالي الإيرادات",
+      "totalBookings": "إجمالي الحجوزات",
+      "activeVenues": "المرافق النشطة",
+      "fromLastMonth": "مقارنة بالشهر الماضي",
+      "allOperational": "جميعها تعمل",
+      "recentBookings": "أحدث الحجوزات",
+      "viewAll": "عرض الكل",
+      "bookingId": "رقم الحجز",
+      "customer": "العميل",
+      "venue": "المرفق",
+      "dateTime": "التاريخ / الوقت",
+      "status": "الحالة",
+      "amount": "المبلغ",
+      "today": "اليوم",
+      "tomorrow": "غدًا",
+      "paid": "مدفوع",
+      "checkedIn": "تم تسجيل الدخول",
+      "pending": "قيد الانتظار"
+    },
+    "venues": {
+      "title": "المرافق",
+      "manageVenues": "إدارة المرافق",
+      "venuesDescription": "يتم عرض محتوى إدارة المرافق هنا."
+    },
+    "bookings": {
+      "title": "الحجوزات",
+      "manageBookings": "إدارة الحجوزات",
+      "bookingsDescription": "يتم عرض محتوى إدارة الحجوزات هنا."
+    },
+    "financials": {
+      "title": "المالية",
+      "financialOverview": "نظرة عامة مالية",
+      "financialDescription": "يتم عرض محتوى الإدارة المالية هنا."
+    },
+    "settings": {
+      "title": "الإعدادات",
+      "settingsDescription": "يتم عرض محتوى الإعدادات هنا.",
+      "languageSection": "اللغة"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "title": "AZS Admin",
+  "dashboard": "Dashboard",
+  "venues": "Venues",
+  "bookings": "Bookings",
+  "financials": "Financials",
+  "settings": "Settings",
+  "about": "About",
+  "login": "Login",
+  "events": "Events",
+  "loading": "Loading...",
+  "error": "Error",
+  "common": {
+    "language": "Language",
+    "arabic": "العربية",
+    "english": "English",
+    "email": "Email",
+    "password": "Password",
+    "login": "Login",
+    "logout": "Logout",
+    "guestLogin": "Continue as Guest",
+    "signInWith": "Sign in with",
+    "or": "or",
+    "followUs": "Follow Us"
+  },
+  "pages": {
+    "login": {
+      "title": "Welcome to AZS Admin",
+      "subtitle": "Sign in to manage your venues and bookings",
+      "emailPlaceholder": "Enter your email",
+      "passwordPlaceholder": "Enter your password",
+      "forgotPassword": "Forgot password?",
+      "signIn": "Sign In"
+    },
+    "about": {
+      "title": "About AZS",
+      "appName": "AZS",
+      "version": "Version",
+      "designedBy": "Designed by",
+      "downloadExpoGo": "Download Expo Go",
+      "scanToInstall": "Scan to install",
+      "managerApp": "Manager App",
+      "playerApp": "Player App"
+    },
+    "dashboard": {
+      "ownerDashboard": "Owner Dashboard",
+      "totalRevenue": "Total Revenue",
+      "totalBookings": "Total Bookings",
+      "activeVenues": "Active Venues",
+      "fromLastMonth": "from last month",
+      "allOperational": "All operational",
+      "recentBookings": "Recent Bookings",
+      "viewAll": "View All",
+      "bookingId": "Booking ID",
+      "customer": "Customer",
+      "venue": "Venue",
+      "dateTime": "Date/Time",
+      "status": "Status",
+      "amount": "Amount",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "paid": "Paid",
+      "checkedIn": "Checked In",
+      "pending": "Pending"
+    },
+    "venues": {
+      "title": "Venues",
+      "manageVenues": "Manage Your Venues",
+      "venuesDescription": "Venue management page content goes here."
+    },
+    "bookings": {
+      "title": "Bookings",
+      "manageBookings": "Manage Bookings",
+      "bookingsDescription": "Booking management page content goes here."
+    },
+    "financials": {
+      "title": "Financials",
+      "financialOverview": "Financial Overview",
+      "financialDescription": "Financial management page content goes here."
+    },
+    "settings": {
+      "title": "Settings",
+      "settingsDescription": "Settings page content goes here.",
+      "languageSection": "Language"
+    }
+  }
+}
